@@ -1,0 +1,42 @@
+{
+  "info": {
+    "name": "星海拾光_召唤流星4_宏",
+    "type": "宏",
+    "update_time": "2026-12-7 17:56:00",
+    "version": "3.2"
+  },
+  "steps": [
+    {
+      "action": "press",
+      "key": "w",
+      "type": "keyboard"
+    },
+    {
+      "duration": 5.1569578647613525,
+      "type": "gap"
+    },
+    {
+      "action": "release",
+      "key": "w",
+      "type": "keyboard"
+    },
+    {
+      "type": "game_key",
+      "key": "bell",
+      "action": "press"
+    },
+    {
+      "type": "gap",
+      "duration": 4
+    },
+    {
+      "type": "game_key",
+      "key": "bell",
+      "action": "release"
+    },
+    {
+      "type": "wait_game_page",
+      "target_game_page": "主界面"
+    }
+  ]
+}

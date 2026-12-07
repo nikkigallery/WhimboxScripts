@@ -1,0 +1,54 @@
+{
+  "info": {
+    "map": "starsea",
+    "name": "星海拾光_召唤流星2",
+    "region": "星海",
+    "target": "无",
+    "test_mode": false,
+    "type": "综合",
+    "update_time": "2026-12-7 17:37:33",
+    "version": "2.0",
+    "count": 0
+  },
+  "points": [
+    {
+      "id": 0,
+      "position": [
+        18864,
+        42246
+      ],
+      "point_type": "TARGET",
+      "move_mode": "WALK",
+      "action": "TELEPORT"
+    },
+    {
+      "id": 1,
+      "position": [
+        19458,
+        41611.5
+      ],
+      "point_type": "TARGET",
+      "move_mode": "WALK"
+    },
+    {
+      "id": 2,
+      "position": [
+        20497.5,
+        41512.5
+      ],
+      "point_type": "TARGET",
+      "move_mode": "WALK"
+    },
+    {
+      "id": 3,
+      "position": [
+        23994,
+        42579
+      ],
+      "point_type": "TARGET",
+      "move_mode": "WALK",
+      "action": "RING_BELL"
+    }
+  ],
+  "loops": []
+}

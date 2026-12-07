@@ -1,0 +1,36 @@
+{
+  "info": {
+    "map": "starsea",
+    "name": "星海拾光_召唤流星3",
+    "region": "星海",
+    "target": "无",
+    "test_mode": false,
+    "type": "综合",
+    "update_time": "2026-12-7 17:45:47",
+    "version": "2.0",
+    "count": 0
+  },
+  "points": [
+    {
+      "id": 0,
+      "position": [
+        8217,
+        18256.5
+      ],
+      "point_type": "TARGET",
+      "move_mode": "WALK",
+      "action": "TELEPORT"
+    },
+    {
+      "id": 1,
+      "position": [
+        5103,
+        21082.5
+      ],
+      "point_type": "TARGET",
+      "move_mode": "WALK",
+      "action": "RING_BELL"
+    }
+  ],
+  "loops": []
+}
